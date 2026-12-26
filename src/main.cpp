@@ -1,5 +1,6 @@
 #include "board.h"
 #include "protocol.h"
+#include "search.h"
 
 #include <cstdint>
 #include <iostream>
@@ -33,7 +34,7 @@ uint64_t perft(Board& board, int depth) {
 
 int main(int argc, char* argv[]) {
     if (argc == 2 && std::string(argv[1]) == "--protocol") {
-        dots_line::Protocol protocol;
+        dots_line::Protocol protocol(dots_line::findBestMove);
         protocol.run(std::cin, std::cout);
         return 0;
     }

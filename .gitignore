@@ -20,6 +20,8 @@ cmake-build-*/
 # Temporary files
 *.tmp
 *.log
+__pycache__/
+*.pyc
 
 # Operating system files
 .DS_Store
